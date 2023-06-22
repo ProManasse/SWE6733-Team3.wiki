@@ -1,1 +1,1 @@
-Welcome to the SWE6733-Team3 wiki!
+This team project aims to build an outdoor app for adventure seekers and provide all online users seamless access to an experience-driven platform that allows them to connect to a community of outdoor enthusiasts and find a match on criteria simply beyond location. It is to be developed by leveraging SCRUM Practice.

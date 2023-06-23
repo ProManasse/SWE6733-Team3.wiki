@@ -1,4 +1,4 @@
-# Kennesaw State University
+## Kennesaw State University
 ### Institution
 
 # Graduate

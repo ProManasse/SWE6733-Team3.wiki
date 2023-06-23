@@ -3,12 +3,15 @@
 
 Class: 
 ### Emerging Software Engineering Processes
-Level: Graduate
-Program: Software Engineering
+Level: 
+### Graduate
+Program: 
+### Software Engineering
 
 This team project aims to build an outdoor app for adventure seekers and provide all online users seamless access to an experience-driven platform that allows them to connect to a community of outdoor enthusiasts and find a match on criteria simply beyond location. It is to be developed by leveraging SCRUM Practice.
 
-Manasse Nkundimana
+### Students
+Manasse Nkundimana; 
 Luciano Niell
 
 

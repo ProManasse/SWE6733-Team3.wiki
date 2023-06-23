@@ -1,7 +1,8 @@
 
 ![image](https://github.com/ProManasse/SWE6733-Team3/assets/61759930/16769e72-f5f6-4315-81d9-35719510f880)
 
-Class: Emerging Software Engineering Processes
+Class: 
+### Emerging Software Engineering Processes
 Level: Graduate
 Program: Software Engineering
 

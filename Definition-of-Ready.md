@@ -1,7 +1,11 @@
 # 0. Application Infrastructure
 
 ## a. Generate Java Rest API in SpringBoot
-
+Estimated Story Points: 1
+<br>
+User Story Excerpt: Not applicable.
+<br>
+Additional Details: The application backend will be administered via SpringBoot as an API using Java 1.8 and SpringBoot 3.1.0 with a PostgreSQL database qith PGAdmin 4.
 ## b. APIKey Model
 
 ## C. API Authentication

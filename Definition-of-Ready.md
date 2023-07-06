@@ -1,7 +1,7 @@
 # 0. Application Infrastructure
 
 ## a. Generate Java Rest API in SpringBoot
-Estimated Story Points: 1
+*Estimated Story Points:* 1
 <br>
 User Story Excerpt: Not applicable.
 <br>
